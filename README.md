@@ -1,6 +1,6 @@
 # IMPRIA Base: Free CRM for print shops and businesses that work with customer files
 
-IMPRIA Base keeps customers, conversations, orders and working folders connected in one CRM on your local network. Install it on one Mac, then work on that computer or from Windows PCs and other Macs on the same network.
+IMPRIA Base keeps customers, conversations, orders and working folders connected in one CRM on your local network. Install it on one Mac or Ubuntu computer, then work on that computer or from Windows PCs and other Macs on the same network.
 
 The CRM and Work Center interfaces are available in English, Spanish and Russian.
 
@@ -8,24 +8,25 @@ Base is free to use in your own business. There is no expiry date, software subs
 
 [Download Base](https://github.com/impria-crm/impria-base/releases/latest) | [Watch the overview](https://youtu.be/Yxdjips93Ec) | [Report an issue](https://github.com/impria-crm/impria-base/issues)
 
-IMPRIA Base is distributed here as a ready-to-install macOS application. This repository contains downloads, documentation and the license; the application's source code is not published. Closed Pro components are not distributed here.
+IMPRIA Base is distributed here as ready-to-install macOS and Ubuntu packages. This repository contains downloads, documentation and the license; the application's source code is not published. Closed Pro components are not distributed here.
 
 ## Download and install
 
-The current stable release is **0.5.6**, available for Apple Silicon and Intel.
-Both installers are signed with Developer ID and notarized by Apple.
-[Release notes, installers and checksums](https://github.com/impria-crm/impria-base/releases/tag/v0.5.6)
+The current stable release is **0.6.0**, available for Apple Silicon, Intel and Ubuntu x86-64.
+Both Mac installers are signed with Developer ID and notarized by Apple.
+[Release notes, installers and checksums](https://github.com/impria-crm/impria-base/releases/tag/v0.6.0)
 
-Open [Releases](https://github.com/impria-crm/impria-base/releases/latest) and choose the DMG for your Mac:
+Open [Releases](https://github.com/impria-crm/impria-base/releases/latest) and choose your installation package:
 
-| Your Mac | Installer filename |
+| Your computer | Installer filename |
 | --- | --- |
 | Apple Silicon (M-series chip) | `IMPRIA-Base-<version>-macOS-arm64.dmg` |
 | Intel processor | `IMPRIA-Base-<version>-macOS-x86_64.dmg` |
+| Ubuntu x86-64 | `IMPRIA-Base-<version>-Ubuntu-amd64.deb` |
 
-Choose Apple menu > About This Mac to check your processor. Open the matching DMG, launch Install IMPRIA and follow the setup instructions. The same installers are available at [impria.app](https://impria.app/).
+Choose Apple menu > About This Mac to check your processor. Open the matching DMG, launch Install IMPRIA and follow the setup instructions. On Ubuntu, open the DEB in App Center, install IMPRIA and follow First Run. The same installers are available at [impria.app](https://impria.app/).
 
-The release includes SHA-256 checksums for both installers. GitHub's automatically generated "Source code" ZIP and TAR.GZ files contain the documentation and license for this repository.
+The release includes SHA-256 checksums for all installers. GitHub's automatically generated "Source code" ZIP and TAR.GZ files contain the documentation and license for this repository.
 
 These are installation packages, not an automatic updater for an existing Base installation. Keep your current installation and Workspace intact; contact hello@impria.app if you need help moving from an older Base version.
 
@@ -144,7 +145,7 @@ This history is useful both for repeat business and when another team member tak
 
 ## Full working access from Windows and Mac
 
-One Mac hosts the shared CRM. From a Windows PC or another Mac on the same local network, you can create and edit orders, work with customers and conversations, change statuses and open linked working folders.
+One Mac or Ubuntu computer hosts the shared CRM. From a Windows PC or another Mac on the same local network, you can create and edit orders, work with customers and conversations, change statuses and open linked working folders.
 
 Use a browser to access the CRM. To open local folders from a card, set up IMPRIA Workspace Opener and access to the shared folder on that workstation. The workstation installer and instructions are available in Work Center's files and workstations setup.
 
@@ -152,15 +153,15 @@ For example, a receptionist can take an order on Windows, a designer can work on
 
 Base uses the owner's account. Separate staff accounts with individual permissions are available in Pro. The reference to teams of about 15 people describes the intended audience, not a technical limit or the number of included accounts.
 
-## A Mac mini as your CRM server
+## Your CRM server
 
-You can use a suitable Mac mini, including a used one: compatible models can be found for a few hundred dollars. Check the current installer's requirements before buying hardware.
+You can use a suitable Mac mini, including a used one, or a compatible Ubuntu x86-64 computer. Check the current installer's requirements before buying hardware.
 
-Leave the Mac mini running in your office. macOS includes settings to prevent automatic sleep and start the computer after power is restored.
+Leave the server running in your office. The operating system offers power and login settings to help resume work after a restart.
 
-During installation, IMPRIA configures startup after you log in to macOS. You do not need to add it to login items separately; macOS may ask you to approve the setting.
+During installation, IMPRIA configures startup after login. Follow the power and restart instructions for your operating system in Work Center.
 
-With power and login settings configured, you can arrange for work to resume automatically after a power outage. If your security settings require a password after restarting, you will need to log in to macOS first.
+With power and login settings configured, you can arrange for work to resume automatically after a power outage. If your security settings require a password after restarting, log in to the server first.
 
 You do not need to rent a cloud server to run the core CRM.
 
@@ -168,7 +169,7 @@ You do not need to rent a cloud server to run the core CRM.
 
 After initial installation and setup, you can use the local CRM without internet access: create and edit orders, change statuses and open working files.
 
-If a customer brings a document on a USB drive, add it to an order and carry on working. Team computers still need a working local network, and the Mac running IMPRIA must be switched on.
+If a customer brings a document on a USB drive, add it to an order and carry on working. Team computers still need a working local network, and the computer running IMPRIA must be switched on.
 
 While the internet is unavailable, external channels such as WhatsApp and email are unavailable too. When connectivity returns, IMPRIA reconnects to the channels and loads the messages retained during the interruption into the CRM.
 
@@ -176,16 +177,16 @@ Customer messaging, cloud synchronization of backups and downloading updates req
 
 ## Backups
 
-Base includes optional backups. Choose a backup folder and enable a schedule.
+Base includes optional backups. Open Backup in Work Center and CRM to configure the cloud connection and schedule.
 
-If that folder is synchronized with your cloud storage, the installed cloud service application uploads the backup copies. The working database remains local; the cloud stores an additional copy.
+On macOS, select a folder synchronized with your cloud storage. On Ubuntu, connect Google Drive from the server in CRM. The working database remains local; the cloud stores an additional copy.
 
-You can use the latest successful backup when restoring on a compatible Mac. Keep backups separate from the working drive, and periodically check that they are being created and can be restored. Keep connection passwords and license keys separately: a working-data backup is not a substitute for them.
+You can use the latest successful backup when restoring on a compatible server. Keep backups separate from the working drive, and periodically check that they are being created and can be restored. Keep connection passwords and license keys separately: a working-data backup is not a substitute for them.
 
-## Get started on one Mac
+## Get started on one computer
 
 1. Open the [latest Base release](https://github.com/impria-crm/impria-base/releases/latest), or choose Base at [impria.app](https://impria.app/).
-2. Choose the Intel or Apple Silicon installer and check that release's system requirements.
+2. Choose the Intel, Apple Silicon or Ubuntu x86-64 installer and check that release's system requirements.
 3. Install the application and open Work Center, IMPRIA's setup interface.
 4. Complete initial setup: language, the owner's personal recovery email, regional settings, the Workspace folder and CRM access.
 5. Open the CRM from Work Center and create your first manual order.
@@ -197,10 +198,10 @@ You can start working with manual orders before connecting every channel. Treat 
 
 ## Connect other computers
 
-1. Make sure the Mac running IMPRIA and your workstations are on the same local network.
+1. Make sure the computer running IMPRIA and your workstations are on the same local network.
 2. Open files and workstations setup in Work Center.
 3. Follow the instructions for Windows or macOS. Set up access to the shared working folder and install Workspace Opener.
-4. Open the shared CRM in the workstation's browser using the installed Mac's local address.
+4. Open the shared CRM in the workstation's browser using the server's local address.
 5. Check that you can create or edit a test order and open its folder from the card.
 
 Each computer does not get a separate database: everyone works with the same CRM and shared working folders. Windows and macOS instructions differ; use the kit supplied by your installation.
@@ -224,11 +225,11 @@ Yes. You can use Base in your own business for free, with no expiry date or lice
 
 ### Does every employee need a Mac?
 
-No. One compatible Mac runs the main system. Staff can use the shared CRM and files from Windows PCs and other Macs on the same network.
+No. One compatible Mac or Ubuntu computer runs the main system. Staff can use the shared CRM and files from Windows PCs and other Macs on the same network.
 
 ### Can I install the main system on Windows?
 
-The packaged IMPRIA installer is for Mac. Windows is supported as a workstation for accessing the CRM and shared files over the local network.
+The main IMPRIA installation is available for macOS and Ubuntu x86-64. Windows is supported as a workstation for accessing the CRM and shared files over the local network.
 
 ### Do I have to upload source files to the cloud?
 
@@ -266,7 +267,7 @@ Source code is not published in this repository. Any code supplied separately re
 
 [Open an issue](https://github.com/impria-crm/impria-base/issues) to report a bug or suggest an improvement.
 
-For bugs, include the Base version, Mac architecture, macOS version, steps to reproduce and expected result. Add a screenshot without confidential information if useful.
+For bugs, include the Base version, computer architecture, operating system version, steps to reproduce and expected result. Add a screenshot without confidential information if useful.
 
 If you want to share how Base fits your industry, describe your usual workflow, what worked and what is missing. These examples help improve the application and its documentation.
 
