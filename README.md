@@ -6,7 +6,7 @@ The CRM and Work Center interfaces are available in English, Spanish and Russian
 
 Base is free to use in your own business. There is no expiry date, software subscription or license-imposed limit on the number of orders.
 
-[Download Base](https://github.com/impria-crm/impria-base/releases/latest) | [Watch the overview](https://youtu.be/Yxdjips93Ec) | [Report an issue](https://github.com/impria-crm/impria-base/issues)
+[Download Base](https://github.com/impria-crm/impria-base/releases/latest) | [Website](https://impria.app/?from=github) ([ES](https://impria.app/es?from=github) · [RU](https://impria.app/ru?from=github)) | [How local folders work](https://impria.app/local-folders?from=github) | [Watch the overview](https://youtu.be/Yxdjips93Ec) | [Report an issue](https://github.com/impria-crm/impria-base/issues)
 
 IMPRIA Base is distributed here as ready-to-install macOS and Ubuntu packages. This repository contains downloads, documentation and the license; the application's source code is not published. Closed Pro components are not distributed here.
 
@@ -24,7 +24,7 @@ Open [Releases](https://github.com/impria-crm/impria-base/releases/latest) and c
 | Intel processor | `IMPRIA-Base-<version>-macOS-x86_64.dmg` |
 | Ubuntu x86-64 | `IMPRIA-Base-<version>-Ubuntu-amd64.deb` |
 
-Choose Apple menu > About This Mac to check your processor. Open the matching DMG, launch Install IMPRIA and follow the setup instructions. On Ubuntu, open the DEB in App Center, install IMPRIA and follow First Run. The same installers are available at [impria.app](https://impria.app/).
+Choose Apple menu > About This Mac to check your processor. Open the matching DMG, launch Install IMPRIA and follow the setup instructions. On Ubuntu, open the DEB in App Center, install IMPRIA and follow First Run. The same installers are available at [impria.app](https://impria.app/?from=github).
 
 The release includes SHA-256 checksums for all installers. GitHub's automatically generated "Source code" ZIP and TAR.GZ files contain the documentation and license for this repository.
 
@@ -185,7 +185,7 @@ You can use the latest successful backup when restoring on a compatible server. 
 
 ## Get started on one computer
 
-1. Open the [latest Base release](https://github.com/impria-crm/impria-base/releases/latest), or choose Base at [impria.app](https://impria.app/).
+1. Open the [latest Base release](https://github.com/impria-crm/impria-base/releases/latest), or choose Base at [impria.app](https://impria.app/?from=github).
 2. Choose the Intel, Apple Silicon or Ubuntu x86-64 installer and check that release's system requirements.
 3. Install the application and open Work Center, IMPRIA's setup interface.
 4. Complete initial setup: language, the owner's personal recovery email, regional settings, the Workspace folder and CRM access.
@@ -253,7 +253,7 @@ IMPRIA Pro adds AI employees for customer conversations, a personal AI assistant
 
 Start with Base and try your normal working process. Upgrade to Pro from Work Center in the installed application.
 
-The Pro license is perpetual. New releases and additional services have separate terms; the end of a paid update-coverage period does not disable the Pro version you already own. Current prices and terms are available at [impria.app](https://impria.app/).
+The Pro license is perpetual. New releases and additional services have separate terms; the end of a paid update-coverage period does not disable the Pro version you already own. Current prices and terms are available at [impria.app](https://impria.app/?from=github).
 
 ## License and distribution
 
@@ -281,5 +281,5 @@ Support is voluntary. You can also buy Pro if you need its features.
 
 Sergei Oseledchik, creator of IMPRIA. Contact: [oseledchikse@gmail.com](mailto:oseledchikse@gmail.com).
 
-[My LinkedIn](https://www.linkedin.com/in/oseledchiks/) | [IMPRIA on YouTube](https://www.youtube.com/@IMPRIA-CRM) | [IMPRIA website](https://impria.app/)
+[My LinkedIn](https://www.linkedin.com/in/oseledchiks/) | [IMPRIA on YouTube](https://www.youtube.com/@IMPRIA-CRM) | [IMPRIA website](https://impria.app/?from=github)
 
