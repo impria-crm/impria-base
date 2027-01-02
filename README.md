@@ -12,9 +12,9 @@ IMPRIA Base is distributed here as ready-to-install macOS and Ubuntu packages. T
 
 ## Download and install
 
-The current stable release is **0.6.2** for Ubuntu x86-64. Apple Silicon and Intel Macs stay on **0.6.0**; both are included in the latest release.
+The current stable release is **0.6.3** for Apple Silicon, Intel Macs and Ubuntu x86-64.
 Both Mac installers are signed with Developer ID and notarized by Apple.
-[Release notes, installers and checksums](https://github.com/impria-crm/impria-base/releases/tag/v0.6.2)
+[Release notes, installers and checksums](https://github.com/impria-crm/impria-base/releases/tag/v0.6.3)
 
 Open [Releases](https://github.com/impria-crm/impria-base/releases/latest) and choose your installation package:
 
